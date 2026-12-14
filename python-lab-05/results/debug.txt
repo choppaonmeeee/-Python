@@ -1,0 +1,18 @@
+Breakpoint 1 at workers.py:13
+Запись добавлена
+Запись добавлена
+Запись добавлена
+> workers.py(13)select_workers()
+-> if matches:
+(Pdb) ('Андреева А. А.', 2015, 11, True)
+(Pdb) > workers.py(13)select_workers()
+-> if matches:
+(Pdb) ('Белов Б. Б.', 2016, 10, False)
+(Pdb) > workers.py(13)select_workers()
+-> if matches:
+(Pdb) ('Волков В. В.', 2026, 0, False)
+(Pdb) Андреева А. А.: 11
+The program finished and will be restarted
+> workers.py(1)<module>()
+-> def show_workers(records):
+(Pdb)

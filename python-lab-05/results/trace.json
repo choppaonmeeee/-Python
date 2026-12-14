@@ -1,0 +1,31 @@
+{
+  "reference_year": 2026,
+  "command": "select 10",
+  "breakpoint_line": 13,
+  "columns": [
+    "name",
+    "year",
+    "experience",
+    "selected"
+  ],
+  "rows": [
+    [
+      "Андреева А. А.",
+      2015,
+      11,
+      true
+    ],
+    [
+      "Белов Б. Б.",
+      2016,
+      10,
+      false
+    ],
+    [
+      "Волков В. В.",
+      2026,
+      0,
+      false
+    ]
+  ]
+}
