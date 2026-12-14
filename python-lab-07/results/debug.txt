@@ -1,0 +1,33 @@
+Breakpoint 1 at coroutine.py:11
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (0, 0)
+(Pdb) (0, 0)
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (1, 5)
+(Pdb) (1, 5)
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (2, 3)
+(Pdb) (2, 3)
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (0, 0)
+(Pdb) (0, 0)
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (1, 7)
+(Pdb) (1, 7)
+Итог: (1, 7)
+> coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (0, 0)
+(Pdb) > coroutine.py(11)running_stats()
+-> value = yield count, total
+(Pdb) (1, 100)
+(Pdb) ['сеанс завершён', 'сеанс завершён']
+The program finished and will be restarted
+> coroutine.py(1)<module>()
+-> class ResetStats(Exception):
+(Pdb)

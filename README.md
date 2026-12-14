@@ -10,5 +10,6 @@
 4. [Списки и кортежи](python-lab-04/README.md)
 5. [Множества и словари](python-lab-05/README.md)
 6. [Функции](python-lab-06/README.md)
+7. [Замыкания, декораторы и генераторы](python-lab-07/README.md)
 
 [Практика по Git](git-lab/README.md)

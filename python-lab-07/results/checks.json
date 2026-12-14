@@ -1,0 +1,425 @@
+{
+  "python": "3.14.0",
+  "cases": {
+    "closures": [
+      {
+        "input": [
+          "Счётчик 1"
+        ],
+        "expected": "2",
+        "output": "2"
+      },
+      {
+        "input": [
+          "Счётчик 2"
+        ],
+        "expected": "9",
+        "output": "9"
+      },
+      {
+        "input": [
+          "Счётчик 1"
+        ],
+        "expected": "4",
+        "output": "4"
+      },
+      {
+        "input": [
+          "Счётчик 2"
+        ],
+        "expected": "8",
+        "output": "8"
+      },
+      {
+        "input": [
+          "Счётчик 1"
+        ],
+        "expected": "6",
+        "output": "6"
+      }
+    ],
+    "decorators": [
+      {
+        "input": [
+          "ratio(9, denominator=3)"
+        ],
+        "expected": "3.0",
+        "output": "3.0"
+      },
+      {
+        "input": [
+          "ratio(9, denominator=0) вызвал исключение"
+        ],
+        "expected": "True",
+        "output": "True"
+      },
+      {
+        "input": [
+          "Оба вызова напечатали измерение"
+        ],
+        "expected": "2",
+        "output": "2"
+      },
+      {
+        "input": [
+          "Имя и документация совпадают с исходными"
+        ],
+        "expected": "('ratio', 'Return the quotient of two numbers.')",
+        "output": "('ratio', 'Return the quotient of two numbers.')"
+      }
+    ],
+    "generator_pipeline": [
+      {
+        "input": [
+          "next(stream)"
+        ],
+        "expected": "22",
+        "output": "22"
+      },
+      {
+        "input": [
+          "Остаток"
+        ],
+        "expected": "[25, 21]",
+        "output": "[25, 21]"
+      },
+      {
+        "input": [
+          "Повторный обход"
+        ],
+        "expected": "[]",
+        "output": "[]"
+      },
+      {
+        "input": [
+          "Нет значений выше порога"
+        ],
+        "expected": "None",
+        "output": "None"
+      }
+    ],
+    "coroutine": [
+      {
+        "input": [
+          "Создание"
+        ],
+        "expected": "(None, 'GEN_CREATED')",
+        "output": "(None, 'GEN_CREATED')"
+      },
+      {
+        "input": [
+          "next()"
+        ],
+        "expected": "((0, 0), 'GEN_SUSPENDED')",
+        "output": "((0, 0), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "send(5)"
+        ],
+        "expected": "((1, 5), 'GEN_SUSPENDED')",
+        "output": "((1, 5), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "send(-2)"
+        ],
+        "expected": "((2, 3), 'GEN_SUSPENDED')",
+        "output": "((2, 3), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "throw(ResetStats)"
+        ],
+        "expected": "((0, 0), 'GEN_SUSPENDED')",
+        "output": "((0, 0), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "send(7)"
+        ],
+        "expected": "((1, 7), 'GEN_SUSPENDED')",
+        "output": "((1, 7), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "send(None), итог StopIteration.value"
+        ],
+        "expected": "((1, 7), 'GEN_CLOSED')",
+        "output": "((1, 7), 'GEN_CLOSED')"
+      },
+      {
+        "input": [
+          "Очистка при штатном завершении"
+        ],
+        "expected": "['сеанс завершён']",
+        "output": "['сеанс завершён']"
+      },
+      {
+        "input": [
+          "next() во втором сеансе"
+        ],
+        "expected": "((0, 0), 'GEN_SUSPENDED')",
+        "output": "((0, 0), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "send(100) во втором сеансе"
+        ],
+        "expected": "((1, 100), 'GEN_SUSPENDED')",
+        "output": "((1, 100), 'GEN_SUSPENDED')"
+      },
+      {
+        "input": [
+          "close()"
+        ],
+        "expected": "(None, 'GEN_CLOSED')",
+        "output": "(None, 'GEN_CLOSED')"
+      },
+      {
+        "input": [
+          "Очистка после close()"
+        ],
+        "expected": "['сеанс завершён', 'сеанс завершён']",
+        "output": "['сеанс завершён', 'сеанс завершён']"
+      }
+    ],
+    "individual_01": [
+      {
+        "input": [
+          "[0, 10], число -2"
+        ],
+        "expected": "0",
+        "output": "0"
+      },
+      {
+        "input": [
+          "[−5, 5], число -2"
+        ],
+        "expected": "-2",
+        "output": "-2"
+      },
+      {
+        "input": [
+          "[0, 10], число 5"
+        ],
+        "expected": "5",
+        "output": "5"
+      },
+      {
+        "input": [
+          "[−5, 5], число 12"
+        ],
+        "expected": "5",
+        "output": "5"
+      },
+      {
+        "input": [
+          "[0, 10], число 12"
+        ],
+        "expected": "10",
+        "output": "10"
+      },
+      {
+        "input": [
+          "[0, 10], число 10"
+        ],
+        "expected": "10",
+        "output": "10"
+      },
+      {
+        "input": [
+          "[0, 10], число True"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "[0, 10], число nan"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "[3, 3], число -1"
+        ],
+        "expected": "3",
+        "output": "3"
+      },
+      {
+        "input": [
+          "[0, 10], число 0"
+        ],
+        "expected": "0",
+        "output": "0"
+      },
+      {
+        "input": [
+          "Фабрика (10, 0)"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "Фабрика (False, 1)"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "Фабрика (0, 1000001)"
+        ],
+        "expected": "None",
+        "output": "None"
+      }
+    ],
+    "individual_02": [
+      {
+        "input": [
+          "Исходная add(2, 4)"
+        ],
+        "expected": "6",
+        "output": "6"
+      },
+      {
+        "input": [
+          "Множитель 3, (2, b=4)"
+        ],
+        "expected": "18",
+        "output": "18"
+      },
+      {
+        "input": [
+          "Множитель −2, (a=2, b=4)"
+        ],
+        "expected": "-12",
+        "output": "-12"
+      },
+      {
+        "input": [
+          "Множитель 0"
+        ],
+        "expected": "0",
+        "output": "0"
+      },
+      {
+        "input": [
+          "Ошибка исходной функции"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "Неверная настройка"
+        ],
+        "expected": "None",
+        "output": "None"
+      },
+      {
+        "input": [
+          "Метаданные"
+        ],
+        "expected": "('add', 'Return the sum of two valid numbers, or None.')",
+        "output": "('add', 'Return the sum of two valid numbers, or None.')"
+      },
+      {
+        "input": [
+          "Тип целочисленного результата"
+        ],
+        "expected": "int",
+        "output": "int"
+      },
+      {
+        "input": [
+          "Результат обёртки с журналом"
+        ],
+        "expected": "6",
+        "output": "6"
+      },
+      {
+        "input": [
+          "Исходный вызов ровно один раз"
+        ],
+        "expected": "[2]",
+        "output": "[2]"
+      }
+    ],
+    "individual_03": [
+      {
+        "input": [
+          "После создания"
+        ],
+        "expected": "GEN_CREATED",
+        "output": "GEN_CREATED"
+      },
+      {
+        "input": [
+          "Первый следующий результат"
+        ],
+        "expected": "(1, 5)",
+        "output": "(1, 5)"
+      },
+      {
+        "input": [
+          "Состояние после yield"
+        ],
+        "expected": "GEN_SUSPENDED",
+        "output": "GEN_SUSPENDED"
+      },
+      {
+        "input": [
+          "Остаток одноразового входа"
+        ],
+        "expected": "[None, None, (2, 7)]",
+        "output": "[None, None, (2, 7)]"
+      },
+      {
+        "input": [
+          "Повторный обход"
+        ],
+        "expected": "[]",
+        "output": "[]"
+      },
+      {
+        "input": [
+          "После исчерпания"
+        ],
+        "expected": "GEN_CLOSED",
+        "output": "GEN_CLOSED"
+      },
+      {
+        "input": [
+          "Пустой вход"
+        ],
+        "expected": "[]",
+        "output": "[]"
+      },
+      {
+        "input": [
+          "Граница и повторы"
+        ],
+        "expected": "[(1, 1), (2, 1)]",
+        "output": "[(1, 1), (2, 1)]"
+      },
+      {
+        "input": [
+          "Неверный порог"
+        ],
+        "expected": "[None]",
+        "output": "[None]"
+      },
+      {
+        "input": [
+          "Неверный источник"
+        ],
+        "expected": "[None]",
+        "output": "[None]"
+      }
+    ]
+  }
+}

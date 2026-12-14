@@ -1,0 +1,101 @@
+{
+  "counters": [
+    [
+      1,
+      2,
+      10
+    ],
+    [
+      2,
+      2,
+      9
+    ],
+    [
+      1,
+      4,
+      9
+    ],
+    [
+      2,
+      4,
+      8
+    ],
+    [
+      1,
+      6,
+      8
+    ]
+  ],
+  "coroutine": [
+    [
+      "Создание",
+      "—",
+      "None",
+      "GEN_CREATED",
+      0
+    ],
+    [
+      "next()",
+      "—",
+      "(0, 0)",
+      "GEN_SUSPENDED",
+      0
+    ],
+    [
+      "send(5)",
+      "5",
+      "(1, 5)",
+      "GEN_SUSPENDED",
+      0
+    ],
+    [
+      "send(-2)",
+      "−2",
+      "(2, 3)",
+      "GEN_SUSPENDED",
+      0
+    ],
+    [
+      "throw(ResetStats)",
+      "сигнал",
+      "(0, 0)",
+      "GEN_SUSPENDED",
+      0
+    ],
+    [
+      "send(7)",
+      "7",
+      "(1, 7)",
+      "GEN_SUSPENDED",
+      0
+    ],
+    [
+      "send(None), итог StopIteration.value",
+      "None",
+      "(1, 7)",
+      "GEN_CLOSED",
+      1
+    ],
+    [
+      "next() во втором сеансе",
+      "—",
+      "(0, 0)",
+      "GEN_SUSPENDED",
+      1
+    ],
+    [
+      "send(100) во втором сеансе",
+      "100",
+      "(1, 100)",
+      "GEN_SUSPENDED",
+      1
+    ],
+    [
+      "close()",
+      "GeneratorExit",
+      "None",
+      "GEN_CLOSED",
+      2
+    ]
+  ]
+}
