@@ -9,5 +9,6 @@
 3. [Работа со строками](python-lab-03/README.md)
 4. [Списки и кортежи](python-lab-04/README.md)
 5. [Множества и словари](python-lab-05/README.md)
+6. [Функции](python-lab-06/README.md)
 
 [Практика по Git](git-lab/README.md)

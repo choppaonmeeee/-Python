@@ -1,0 +1,21 @@
+Breakpoint 1 at recursion.py:4
+> recursion.py(6)factorial()
+-> if number < 0:
+(Pdb) 3
+(Pdb) > recursion.py(6)factorial()
+-> if number < 0:
+(Pdb) 2
+(Pdb) > recursion.py(6)factorial()
+-> if number < 0:
+(Pdb) 1
+(Pdb) > recursion.py(6)factorial()
+-> if number < 0:
+(Pdb) 0
+(Pdb) Факториал: 6
+Фибоначчи (рекурсия): 2
+Фибоначчи (кеш): 2
+Фибоначчи (цикл): 2
+The program finished and will be restarted
+> recursion.py(1)<module>()
+-> from functools import lru_cache
+(Pdb)

@@ -1,0 +1,58 @@
+{
+  "factorial": [
+    {
+      "event": "call",
+      "number": 3,
+      "value": null
+    },
+    {
+      "event": "call",
+      "number": 2,
+      "value": null
+    },
+    {
+      "event": "call",
+      "number": 1,
+      "value": null
+    },
+    {
+      "event": "call",
+      "number": 0,
+      "value": null
+    },
+    {
+      "event": "return",
+      "number": 0,
+      "value": 1
+    },
+    {
+      "event": "return",
+      "number": 1,
+      "value": 1
+    },
+    {
+      "event": "return",
+      "number": 2,
+      "value": 2
+    },
+    {
+      "event": "return",
+      "number": 3,
+      "value": 6
+    }
+  ],
+  "fib_cached_10": {
+    "cold": {
+      "hits": 8,
+      "misses": 11,
+      "maxsize": null,
+      "currsize": 11
+    },
+    "warm": {
+      "hits": 9,
+      "misses": 11,
+      "maxsize": null,
+      "currsize": 11
+    }
+  }
+}
